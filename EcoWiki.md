@@ -1,0 +1,1 @@
+Vítej na **EcoWiki** - nápovědě ke hře LeoSight Eco!
