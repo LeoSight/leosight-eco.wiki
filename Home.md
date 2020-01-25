@@ -1,1 +1,1 @@
-Welcome to the leosight-eco wiki!
+Vítej na **EcoWiki** - nápovědě ke hře LeoSight Eco!
