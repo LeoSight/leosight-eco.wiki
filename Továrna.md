@@ -4,6 +4,8 @@ Z **5x ledku** a **2x síry** vyrobí **4x střelný prach**.
 
 Z **3x střelného prachu**, **1x olova** a **3x železa** vyrobí **3x munici**.
 
+Tento proces se opakuje každých 15 vteřin.
+
 ```js
 if(niter >= 5 && sulfur >= 2){
     newMaterials.niter = niter - 5;
