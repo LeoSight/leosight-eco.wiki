@@ -8,7 +8,7 @@ Z **3x střelného prachu**, **1x olova** a **3x železa** vyrobí **3x munici**
 
 Z **5x bauxitu** vyrobí **3x hliník**.
 
-Z **5x dřeva** vyrobí **5x dřevené uhlí*.
+Z **5x dřeva** vyrobí **5x dřevené uhlí**.
 
 Tento proces se opakuje každých 15 vteřin.
 
