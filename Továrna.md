@@ -1,6 +1,6 @@
 Současně (dočasně) funguje továrna velice jednoduše:
 
-**Každé** zpracování bere **1x uhlí** a **1x pšenici** za **každou** továrnu co hráč vlastní.
+**Každé** zpracování bere **1x uhlí** a **1x pšenici** za **každou zapnutou** továrnu co hráč vlastní.
 
 Z **5x ledku** a **2x síry** vyrobí **4x střelný prach**.
 
