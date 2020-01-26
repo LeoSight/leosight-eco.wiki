@@ -13,28 +13,34 @@ Z **5x dřeva** vyrobí **4x dřevené uhlí**.
 Tento proces se opakuje každých 15 vteřin.
 
 ```js
-if(current.wheat >= 1) {
-    newMaterials.wheat = current.wheat - 1;
-}else{
-    return;
-}
-if(niter >= 5 && sulfur >= 2){
-    newMaterials.niter = niter - 5;
-    newMaterials.sulfur = sulfur - 2;
-    newMaterials.gunpowder = gunpowder + 4;
-}
-if(gunpowder >= 3 && lead >= 1 && iron >= 3){
-    newMaterials.gunpowder = gunpowder - 3;
-    newMaterials.lead = lead - 1;
-    newMaterials.iron = iron - 3;
-    newMaterials.ammo = ammo + 3;
-}
-if (current.bauxite >= 5 && max.aluminium > current.aluminium){
-    newMaterials.bauxite = current.bauxite - 5;
-    newMaterials.aluminium = current.aluminium + 3;
-}
-if(current.wood >= 5 && max.coal > current.coal){
-    newMaterials.wood = current.wood - 5;
-    newMaterials.coal = current.coal + 4;
+switch(cell.type) {
+	case 'coal':
+		if(current.wood >= 5 && max.coal > current.coal){
+			newMaterials.wood = current.wood - 5;
+			newMaterials.coal = current.coal + 4;
+		}
+		break;
+	case 'gunpowder':
+		if(current.niter >= 5 && current.sulfur >= 2 && max.gunpowder > current.gunpowder){
+			newMaterials.niter = current.niter - 5;
+			newMaterials.sulfur = current.sulfur - 2;
+			newMaterials.gunpowder = current.gunpowder + 4;
+		}
+		break;
+	case 'ammo':
+		if (current.gunpowder >= 3 && current.lead >= 1 && current.iron >= 3 && max.ammo > current.ammo) {
+			newMaterials.gunpowder = current.gunpowder - 3;
+			newMaterials.lead = current.lead - 1;
+			newMaterials.iron = current.iron - 3;
+			newMaterials.ammo = current.ammo + 3;
+		}
+		break;
+	case 'aluminium':
+	default:
+		if (current.bauxite >= 5 && max.aluminium > current.aluminium){
+			newMaterials.bauxite = current.bauxite - 5;
+			newMaterials.aluminium = current.aluminium + 3;
+		}
+		break;
 }
 ```
