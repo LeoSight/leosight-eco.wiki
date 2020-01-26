@@ -13,6 +13,18 @@ Z **5x dřeva** vyrobí **4x dřevené uhlí**.
 Tento proces se opakuje každých 15 vteřin.
 
 ```js
+if(current.wheat >= 1) {
+	newMaterials.wheat = current.wheat - 1;
+}else{
+	return;
+}
+
+if(current.coal >= 1) {
+	newMaterials.coal = current.coal - 1;
+}else if(cell.type !== 'coal'){
+	return;
+}
+
 switch(cell.type) {
 	case 'coal':
 		if(current.wood >= 5 && max.coal > current.coal){
