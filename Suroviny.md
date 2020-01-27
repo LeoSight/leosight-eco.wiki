@@ -8,7 +8,7 @@
 ***
 **Zlato:** 
 * Dá se získat **těžbou** v dolech. 
-* Je potřebné pro **stavbu** _vojenské základny_(1000x).
+* Je potřebné pro **stavbu** _vojenské základny_(1000x) a **výrobu** _peněz_ v _mincovně_, kde to bere **každou** minutu: **Zlato(1x)** = **Peníze(1x)**
 
 **Uhlí:**
 * Dá se získat **těžbou** v dolech. 
