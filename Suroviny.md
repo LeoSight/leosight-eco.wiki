@@ -4,7 +4,7 @@
 
 **Každá** surovina se mimo jiné dá získat i **obchodováním**.
 
-**Každá** surovina se mimo jiné dá získat i **obsazením** skladu **jiného* hráče. 
+**Každá** surovina se mimo jiné dá získat i **obsazením** skladu **jiného** hráče. 
 ***
 **Zlato:** 
 * Dá se získat **těžbou** v dolech. 
