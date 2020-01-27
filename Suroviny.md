@@ -15,7 +15,7 @@
 * Je potřebné pro **funkčnost továrny**, kde to bere **každých** 15 vteřin 1x uhlí za **každou zapnutou** továrnu co hráč vlastní.
 
 **Ropa:** ![obrázek ropy](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/resources/oil.png)
-* Dá se získat **těžbou** v dolech. ![obrázek dolu na ropu](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/builds/4.png)
+* Dá se získat **těžbou** v ropném vrtu. ![obrázek dolu na ropu](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/builds/4.png)
 * Je potřebná pro: _Work in progress_
 
 **Železo:** ![obrázek železa](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/resources/iron.png)
