@@ -40,7 +40,7 @@
 
 **Střelný prach:**
 * Dá se získat **výrobou** v továrně: **Ledek(5x)** + **Síra(2x)** = **Střelný prach(4x)**
-* Je potřebný pro **výrobu* _munice_(3x).
+* Je potřebný pro **výrobu** _munice_(3x).
 
 **Munice:**
 * Dá se získat **výrobou** v továrně: **Střelný prach(3x)** + **Olovo(1x)** + **Železo(5x)** = **Munice(3x)**
