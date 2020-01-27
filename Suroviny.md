@@ -46,8 +46,8 @@
 * Dá se získat **výrobou** v továrně: **Střelný prach(3x)** + **Olovo(1x)** + **Železo(5x)** = **Munice(3x)**
 * Dá se získat **dobytím** HQ jiného hráče, což mu sebere **všechnu** jeho munici.
 * Munice se ubírá podle **počtu vlastněných polí** / **200** + **počtu vojenských základen** a to vše **zaokrouhleno**.
-* Je potřebná pro **obranu** okolí 4x do stran a 3x úhlopříčně okolo vašeho **HQ** nebo **vojenské základny**, to funguje **jen pokud** máte **více** munice než jiný hráč který na vás **útočí**.
-* Je potřebná pro **útok** na okolí 4x do stran a 3x úhlopříčně okolo **HQ** nebo **vojenskou základnu** jiného hráče, to funguje **jen pokud** máte **více** munice než jiný hráč na kterého **útočíte**.
+* Je potřebná pro **obranu** okolí 4x do stran a 3x úhlopříčně(viz.obrázek) okolo vašeho **HQ** nebo **vojenské základny**, to funguje **jen pokud** máte **více** munice než jiný hráč který na vás **útočí**.
+* Je potřebná pro **útok** na okolí 4x do stran a 3x úhlopříčně(viz.obrázek) okolo **HQ** nebo **vojenskou základnu** jiného hráče, to funguje **jen pokud** máte **více** munice než jiný hráč na kterého **útočíte**.
 
 ![HQ ilustrace](https://i.gyazo.com/c0f7e1915732e66a49a9c53d20736fa3.png) 
 ![VZ ilustrace](https://i.gyazo.com/10e56d426d21ab6d71ed3aac64bb64da.png)
