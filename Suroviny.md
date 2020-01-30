@@ -16,7 +16,7 @@
 
 **Ropa:** ![obrázek ropy](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/resources/oil.png)
 * Dá se získat **těžbou** v ropném vrtu. ![obrázek dolu na ropu](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/builds/4.png)
-* Je potřebná pro: _Work in progress_
+* Je potřebná pro **výrobu** _nafty_(3x)
 
 **Železo:** ![obrázek železa](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/resources/iron.png)
 * Dá se získat **těžbou** v dolech. ![obrázek dolu na železo](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/builds/5.png)
@@ -68,3 +68,7 @@
 * Dá se získat **pěstováním** automaticky, kde je **1x dřevo** za **5 minut** vynásobeno **počtem vlastněných polí**, ![obrázek lesa](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/builds/18_5.png)
 * Také se místo čekání na **automatické** pokácení dá pokácet strom **ručně**, kde hráč za pokácení jednoho stromu dostane **10x dřevo**.
 * Je potřebné pro **výrobu** _dřevěného uhlí_(5x) a **stavbu** _pole_(10x).
+
+**Nafta:** ![obrázek nafty](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/resources/fuel.png)
+* Dá se získat **výrobou** v továrně: **Ropa(3x)** = **Nafta(2x)**
+* Je potřebná pro přepravu surovin na **větší** vzdálenost od **exportního skladu**. _Čím větší vzdálenost od exportního skladu tím víc nafty potřeba._
