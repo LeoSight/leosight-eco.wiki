@@ -71,4 +71,5 @@
 
 **Nafta:** ![obrázek nafty](https://raw.githubusercontent.com/LeoSight/leosight-eco/master/client/images/resources/fuel.png)
 * Dá se získat **výrobou** v továrně: **Ropa(3x)** = **Nafta(2x)**
-* Je potřebná pro přepravu surovin na **větší** vzdálenost od **exportního skladu**. _Čím větší vzdálenost od exportního skladu tím víc nafty potřeba._
+* Je potřebná pro přepravu surovin na **větší** vzdálenost od **exportního skladu**. 
+* Čím větší vzdálenost od exportního skladu tím víc nafty potřeba.
