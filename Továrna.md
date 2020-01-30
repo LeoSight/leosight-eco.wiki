@@ -10,6 +10,8 @@ Z **5x bauxitu** vyrobí **3x hliník**.
 
 Z **5x dřeva** vyrobí **4x dřevené uhlí**.
 
+Z **3x ropy** vyrobí **2x naftu**.
+
 Tento proces se opakuje každých 15 vteřin.
 
 ```js
@@ -45,6 +47,12 @@ switch(cell.type) {
 			newMaterials.lead = current.lead - 1;
 			newMaterials.iron = current.iron - 3;
 			newMaterials.ammo = current.ammo + 3;
+		}
+		break;
+	case 'fuel':
+		if (current.oil >= 3 && max.fuel > current.fuel) {
+			newMaterials.oil = current.oil - 3;
+			newMaterials.fuel = current.fuel + 2;
 		}
 		break;
 	case 'aluminium':
